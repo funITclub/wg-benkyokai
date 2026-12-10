@@ -67,6 +67,7 @@ WG のリポジトリは複数人で触るので、**`main` に直接 push し�
 ```
 config/                設定（共通 settings_common / 本番 settings / 開発 settings_dev）
 core/                  最初のアプリ。トップページとテストだけ入っている
+benkyokai_activity/    活動ページ（/activity/。本番は /benkyokai/activity/）。GitHub の Issue と Project #6 を読んで出す
 .devcontainer/         開発環境（VS Code の Dev Container）の定義
 .vscode/               VS Code の共通設定（F5 の起動構成・タスク）
 .github/workflows/     PR と main への push でテストを流す
