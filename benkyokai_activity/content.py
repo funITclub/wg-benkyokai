@@ -27,7 +27,8 @@ SLIDES_SUMMARY = ''
 
 # トップの「関連リンク」。（名前, URL）を並べる。WG が作っている Web アプリなど
 LINKS = [
-    # ('Webアプリ', 'https://funitclub.org/benkyokai/'),
+    # テーマ「（資格）IPA基本情報技術者」で使っている対策アプリ。ソースは homepage の works/fe にあり、運営が持つ
+    ('（資格）IPA基本情報技術者：IPA基本情報技術者試験問題集', 'https://funitclub.org/fe/'),
 ]
 
 # チケットを読む GitHub のリポジトリ（funITclub/ の下）。チケットは会員がここに直接書く。
